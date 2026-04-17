@@ -1,5 +1,6 @@
 ```sh
 export MY_DOMAIN=localhost:8000
+export MY_DOMAIN=https://lab12-agent-production-4620.up.railway.app
 
 curl ${MY_DOMAIN}/health
 
